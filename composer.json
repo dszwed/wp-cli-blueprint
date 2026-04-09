@@ -1,0 +1,19 @@
+{
+    "name": "dszwed/wp-cli-blueprint",
+    "description": "WP-CLI command package for managing WP Playground blueprints",
+    "type": "wp-cli-package",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Dawid Szwed",
+            "email": "dawid.szwed@gmail.com",
+            "homepage": "https://wp360.pro"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "files": [ "command.php" ]
+    }
+}
