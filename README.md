@@ -30,17 +30,6 @@ Notes:
 - Unsupported steps are reported as warnings.
 - Destination directory must be empty when it already exists.
 
-### Generate blueprint JSON
-
-```bash
-wp blueprint generate [--source=<path>] [--output=<path>] [--force] [--pretty] [--dry-run]
-```
-
-Defaults:
-- `--source=blueprint.php`
-- `--output=playground-blueprint.json`
-- `--pretty=true`
-
 ## Typical flow
 
 ```bash
